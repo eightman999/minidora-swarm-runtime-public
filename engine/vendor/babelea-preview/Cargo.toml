@@ -1,0 +1,20 @@
+[package]
+name = "babelea"
+version = "0.2.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+description = "A deterministic token-space knowledge layer one level above RAG: write-time atomization, zero-copy mmap retrieval, pre-existing cognitive memory state, and fixed-budget packing."
+repository = "https://github.com/Babelea/Babelea"
+readme = "README.md"
+keywords = ["rag", "memory", "knowledge-graph", "mcp", "bpe"]
+categories = ["algorithms", "database-implementations", "text-processing"]
+exclude = [
+    ".github/",
+    "assets/",
+    "integrations/",
+    "tests/test_*.py",
+]
+
+[dependencies]
+tiktoken-rs = "0.7"

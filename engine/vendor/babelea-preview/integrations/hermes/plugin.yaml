@@ -1,0 +1,16 @@
+name: babelea
+version: "0.1.0"
+description: "Deterministic zero-weight cognitive memory provider for Hermes Agent: sub-millisecond mmap .bpack + WAL overlay, monotonic KV-cache prefix, cross-script phonetics, 2-3 hop Stigmergy, and zero-noise passthrough."
+author: Babelea
+license: MIT
+homepage: https://github.com/Babelea/Babelea
+manifest_version: 2
+platforms:
+  - linux
+  - macos
+  - windows
+hooks:
+  - on_session_end
+  - on_session_switch
+  - on_pre_compress
+  - on_memory_write

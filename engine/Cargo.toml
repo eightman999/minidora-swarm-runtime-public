@@ -1,0 +1,10 @@
+[package]
+name = "minidora-engine"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+description = "Unified Rust research & memory runtime + MCP server fusing Babelea, RustXNG, RustScrapling, Mekiki, and Imozuru."
+
+[dependencies]
+babelea = { path = "vendor/babelea-preview" }

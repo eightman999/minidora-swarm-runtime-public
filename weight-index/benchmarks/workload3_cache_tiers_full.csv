@@ -1,0 +1,5 @@
+config,storage_format,policy,l0_slots,l1_slots,l2_slots,total_expert_calls,l0_hits,l1_hits,l2_ram_hits,l3_ssd_misses,vram_hit_rate,ram_or_vram_hit_rate,logical_pread_mib,proc_io_read_mib,ssd_read_ms,h2d_ms,dequant_ms,total_wall_ms,peak_vram_mib
+B1a_pure_lru_bf16_2.4GB,bf16,lru,0,34,0,3456,0,0,0,3456,0.0,0.0,61965.0,24200.77,66238.784,5876.056,19521.674,91782.26,2537.47
+B1b_pure_lru_packed_fp4_2.4GB,packed_fp4,lru,0,128,0,3456,0,1500,0,1956,0.43403,0.43403,35070.47,25989.3,66921.579,3421.742,19499.707,89976.13,2537.47
+B2a_slru_packed_fp4_2.4GB,packed_fp4,slru,0,128,0,3456,0,1433,0,2023,0.41464,0.41464,36271.76,22598.26,58947.257,3472.48,19481.411,82029.09,2537.47
+B2b_3tier_slru_l0_l1_l2,packed_fp4,slru,16,240,640,3456,84,1892,778,702,0.57176,0.79688,12586.64,12591.4,31249.383,2508.244,18881.05,52750.58,5628.37

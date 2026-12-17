@@ -1,0 +1,51 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "babelea hook prefetch ~/.babelea/memory.bpack --wal ~/.babelea/memory.bwal --tombstone ~/.babelea/memory.btomb --mem-repo ~/.babelea/mem_repo --budget 256"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "babelea hook ingest ~/.babelea/memory.bpack --wal ~/.babelea/memory.bwal --tombstone ~/.babelea/memory.btomb --mem-repo ~/.babelea/mem_repo --auto-compact 2048"
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "babelea hook ingest ~/.babelea/memory.bpack --wal ~/.babelea/memory.bwal --tombstone ~/.babelea/memory.btomb --mem-repo ~/.babelea/mem_repo --auto-compact 2048"
+          }
+        ]
+      }
+    ]
+  },
+  "mcpServers": {
+    "babelea": {
+      "command": "babelea",
+      "args": [
+        "serve",
+        "~/.babelea/memory.bpack",
+        "--tombstone",
+        "~/.babelea/memory.btomb",
+        "--wal",
+        "~/.babelea/memory.bwal",
+        "--auto-compact",
+        "2048",
+        "--mem-repo",
+        "~/.babelea/mem_repo"
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "minidora-engine": {
+      "command": "/path/to/minidora-swarm-runtime-public/engine/minidora-engine-ssh",
+      "args": [
+        "mcp"
+      ],
+      "env": {
+        "MINIDORA_SSH_HOST": "worker.example.org",
+        "MINIDORA_REMOTE_ROOT": "/srv/minidora/engine"
+      }
+    },
+    "minidora-weight-index": {
+      "command": "/path/to/minidora-swarm-runtime-public/weight-index/weight-index-ssh",
+      "args": [
+        "mcp"
+      ],
+      "env": {
+        "WIDX_SSH_HOST": "worker.example.org",
+        "WIDX_REMOTE_ROOT": "/srv/minidora/weight-index"
+      }
+    }
+  }
+}

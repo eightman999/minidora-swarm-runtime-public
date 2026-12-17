@@ -1,0 +1,97 @@
+# Secrets, credentials, and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa*
+id_ed25519*
+*credentials*
+*.secret
+*.log
+
+# Large model weights, shards, indexes, and binary dumps
+*.safetensors
+*.f16
+*.bf16
+*.f32
+*.gguf
+*.ggml
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+*.bpack
+*.bwal
+*.btomb
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.parquet
+*.mmap
+*.widx
+*.tar
+*.tar.*
+*.tgz
+*.zip
+*.gz
+*.bz2
+*.xz
+*.zst
+*.7z
+
+# Rust build artifacts
+target/
+**/*.rs.bk
+
+# Python build, cache, and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Vendored nested git metadata
+vendor/*/.git
+**/.git/
+
+# Runtime state, local configuration and new benchmark runs
+data/
+bin/
+index/
+engram_l2/
+mcp-config.json
+*.local.json
+weight-index/benchmarks/local/
+weight-index/benchmarks/last_run_stdout.json
+weight-index/benchmarks/*_quick.*
+
+# Local output and work directories
+outputs/
+work/
+records/
+models/
+mac/
+
+# OS and editor noise
+.DS_Store
+._*
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/

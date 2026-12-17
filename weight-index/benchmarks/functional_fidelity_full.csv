@@ -1,0 +1,8 @@
+mode,avg_active_k,rel_l2_error,cosine_sim,projected_logit_kl,top1_head_agreement,engram_gate_mean,engram_delta_norm_ratio
+B0_exact_oracle_k6,6.0,0.0,1.0,0.0,1.0,0.04443,0.29818
+adaptive_k_tau0.45,3.113,0.337572,0.942763,0.480069,0.5312,0.0463,0.1951
+top2_fixed_budget,2.0,0.445325,0.899795,0.762898,0.4531,0.0465,0.19557
+engram_off_ablation,6.0,0.566711,0.826215,1.186726,0.3906,,
+control3_engram_salt_shift,6.0,0.582346,0.816586,1.279456,0.375,0.07566,0.76774
+control2_permuted_experts,6.0,0.962218,0.537019,4.17925,0.0312,0.04398,0.91024
+control4_random_router,6.0,0.95952,0.539368,3.951854,0.0781,0.04406,0.91247

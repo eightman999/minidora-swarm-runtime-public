@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+PROJECT_DIR="$(cd "$(dirname "$0")" && pwd)"
+# shellcheck source=scripts/remote.sh
+source "$PROJECT_DIR/../scripts/remote.sh"
+configure_remote "${MINIDORA_SSH_HOST:?Set MINIDORA_SSH_HOST}" "${MINIDORA_REMOTE_ROOT:?Set MINIDORA_REMOTE_ROOT}"
+bridge minidora-engine MINIDORA_ENGINE_ROOT "$@"

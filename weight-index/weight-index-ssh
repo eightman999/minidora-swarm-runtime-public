@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+PROJECT_DIR="$(cd "$(dirname "$0")" && pwd)"
+# shellcheck source=scripts/remote.sh
+source "$PROJECT_DIR/../scripts/remote.sh"
+configure_remote "${WIDX_SSH_HOST:?Set WIDX_SSH_HOST}" "${WIDX_REMOTE_ROOT:?Set WIDX_REMOTE_ROOT}"
+bridge widx WIDX_ROOT "$@"

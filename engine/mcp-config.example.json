@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "minidora-engine": {
+      "command": "/path/to/minidora-swarm-runtime-public/engine/minidora-engine-ssh",
+      "args": [
+        "mcp"
+      ],
+      "env": {
+        "MINIDORA_SSH_HOST": "worker.example.org",
+        "MINIDORA_REMOTE_ROOT": "/srv/minidora/engine"
+      }
+    }
+  }
+}
